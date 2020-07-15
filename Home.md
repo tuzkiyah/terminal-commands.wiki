@@ -5,9 +5,9 @@ important terminal commands:
 
 ### Command list
 
-* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home#wget)
-* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home#sudo)
-* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home#ln)
+* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home/#wget)
+* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home/#sudo)
+* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home/#ln)
 * [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Home#touch)
 * [ls](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ls)
 * [cd](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#cd)
