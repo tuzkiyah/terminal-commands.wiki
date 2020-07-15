@@ -1,8 +1,8 @@
 ### Download and Install Google Chorme on Ubuntu 20.04 LTS
 
 
-Step 1. First install the gdebi and wget packages. By using gdebi to install Google Chrome browser we also ensure that any possible package  
-        prerequisites are met during the installation: 
+Step 1. First install the gdebi and wget packages. By using gdebi to install Google Chrome browser we also ensure that 
+        any possible package prerequisites are met during the installation: 
 
 
         `$ sudo apt install gdebi-core wget`
