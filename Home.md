@@ -1,21 +1,235 @@
-Welcome to the terminal-commands wiki!
 
-# important ubuntu help
+# important ubuntu terminal commands
 
 important terminal commands:
 
-1. this command will help to download a file from download link online:
+* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#wget)
+* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#sudo)
+* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ln)
+* [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#touch)
+* [ls](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ls)
+* [cd](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#cd)
+* [grep](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#grep)
+* [tab](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#tab)
+* [mkdir](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#mkdir)
+* [rm](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#rm)
+* [tar](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#tar)
+* [apt](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#apt)
+
+
+***
+
+### wget
+
+This command will help to download a file from download link online:
 
 ```
 
 wget
 
-example:
+Example:
 
-wget http://download.api.software.com/track/beta/endpoint/os/linux-x64-ubuntu-13-04 -O software.tar.gz
+$ wget http://download.api.software.com/download-link -O software.tar.gz
 
 ```
 
+The purpose of -O flag is to copy the download file into software.tar.gz new file that will be created by this command. so this command create a new file with the name software.tar.gz and copy the content of downloaded file into it. if you don't use -O flag than the file name stay the same as the original downloaded file name.
 
+***
 
-the purpose of -O flag is to copy the download file into software.tar.gz new file that will be created by this command. so this command create a new file with the name software.tar.gz and copy the content of downloaded file into it. if you don't use -O flag than the file name stay the same as the original downloaded file name.
+### sudo
+
+This command will help to run any command as a super user:
+
+```
+
+sudo
+
+Example:
+
+$ sudo wget http://download.api.software.com/link -O software.tar.gz
+
+```
+
+This will make sure to download a file even if the user has no rights (for local machine) to download it, for this the terminal may ask for super user password, if its not been given already.
+
+***
+
+### ln
+
+This command will create link to executable:
+
+```
+
+ln
+
+Example:
+
+sudo ln -s /opt/software-exe-ver1/server /usr/bin/software-exe
+
+```
+
+Create a link to the executable file.
+
+***
+
+### touch
+
+This command will create file
+
+```
+
+touch
+
+Example:
+
+touch filename.txt
+
+```
+
+Empty file will be created with the name filename.txt
+
+***
+
+### ls
+
+This will list the files and folders of the current directory. using it with the | grep can be very handy.
+
+```
+
+ls
+
+Example:
+
+ls
+
+```
+
+List will be shown of the current directory of the terminal.
+
+***
+
+### cd
+
+It will change the current directory.
+
+```
+
+cd
+
+examples:
+
+cd ..
+It will take you one directory level backward.
+
+cd /path/to/dir
+It will take you to that specific directory.
+
+cd folder-name
+It will take you inside folder name folder-name
+
+```
+
+***
+
+### grep
+
+This command used with other commands that shows list e.g. ls and many other commands also shows listing therefore simply append at the end of them to limit the listings. 
+
+```
+
+| grep
+
+example:
+
+ls | grep name
+
+```
+
+It will only show the files or folder list with the name "name" in their name.
+
+***
+
+### tab
+
+It is not a command rather this is a keyboard key when pressed will automatically complete the commands that are incomplete usually works for completing directory path.
+
+```
+
+Example:
+
+cd name
+
+When pressed "tab" than it will list all the files and folders that starts with the text "name" 
+
+name1name name2name
+
+Thus entering "1" or "2" and than again pressing the "tab" will complete the rest of the file or folder name for you.
+
+```
+
+***
+
+### mkdir
+
+It will make a new directory in a current directory.
+
+```
+
+Example:
+
+$ mkdir new-dir
+
+```
+
+It will make a new directory with the name "new-dir"
+
+***
+
+### rm
+
+Will delete files or folders or files within folder.
+
+```
+
+Example:
+
+$ sudo rm -rf /usr/bin/software
+
+```
+
+It will delete the software directory and all the files within.
+
+***
+
+### tar
+
+Used to unzip files.
+
+```
+
+Example:
+
+$ sudo tar -zxvf ~/Downloads/software.tar.gz -C /opt/
+
+```
+
+It will unzip the file named "software.tar.gz" and paste the content within /opt/ folder.
+
+***
+
+### apt
+
+Used to install apps/libraries on ubuntu with simple commands.
+
+```
+
+Example:
+
+$ sudo apt install libssl-dev
+
+```
+
+It will install "libssl-dev" library.
+
+***
