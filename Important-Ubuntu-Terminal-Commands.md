@@ -1,7 +1,5 @@
 
-# important ubuntu terminal commands
-
-important terminal commands:
+Important terminal commands are as follows:
 
 ### Command list
 
