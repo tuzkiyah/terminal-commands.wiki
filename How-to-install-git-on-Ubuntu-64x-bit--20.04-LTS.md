@@ -1,13 +1,22 @@
-### Download & Install Git quick and fast:
+### Download & Install Git, Gitk, Gitg quick and fast:
 
 
-`~$ sudo apt install git`
+```
+~$ sudo apt install git
+~$ sudo apt install gitk
+~$ sudo apt install gitg
+```
 
-1. Open Terminal and paste the command mentioned above and then Press Enter.
+1. Open Terminal and paste the command mentioned above and then press Enter.
 
-2. It may ask for the password and then enter your user password
+2. It may ask for the password and then enter your user password.
 
-3. wait for the installation to complete. Once it finished then just type git. If the following the text appears then it means git has been successfully installed in your machine. 
+3. Wait for the installation to complete. Once it finished then just type git. If the following the text appears then it means git has been   
+   successfully installed in your machine. 
+
+4. The method of installation of Gitk, Gitg, is similar to the Git.
+
+
 
 ```
 usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]
