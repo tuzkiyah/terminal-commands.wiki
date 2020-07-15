@@ -3,6 +3,8 @@
 
 important terminal commands:
 
+### Command list
+
 * [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#wget)
 * [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#sudo)
 * [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ln)
@@ -35,6 +37,8 @@ $ wget http://download.api.software.com/download-link -O software.tar.gz
 
 The purpose of -O flag is to copy the download file into software.tar.gz new file that will be created by this command. so this command create a new file with the name software.tar.gz and copy the content of downloaded file into it. if you don't use -O flag than the file name stay the same as the original downloaded file name.
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### sudo
@@ -52,6 +56,8 @@ $ sudo wget http://download.api.software.com/link -O software.tar.gz
 ```
 
 This will make sure to download a file even if the user has no rights (for local machine) to download it, for this the terminal may ask for super user password, if its not been given already.
+
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
 
 ***
 
@@ -71,6 +77,8 @@ sudo ln -s /opt/software-exe-ver1/server /usr/bin/software-exe
 
 Create a link to the executable file.
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### touch
@@ -89,6 +97,8 @@ touch filename.txt
 
 Empty file will be created with the name filename.txt
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### ls
@@ -106,6 +116,8 @@ ls
 ```
 
 List will be shown of the current directory of the terminal.
+
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
 
 ***
 
@@ -130,6 +142,8 @@ It will take you inside folder name folder-name
 
 ```
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### grep
@@ -147,6 +161,8 @@ ls | grep name
 ```
 
 It will only show the files or folder list with the name "name" in their name.
+
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
 
 ***
 
@@ -168,6 +184,8 @@ Thus entering "1" or "2" and than again pressing the "tab" will complete the res
 
 ```
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### mkdir
@@ -183,6 +201,8 @@ $ mkdir new-dir
 ```
 
 It will make a new directory with the name "new-dir"
+
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
 
 ***
 
@@ -200,6 +220,8 @@ $ sudo rm -rf /usr/bin/software
 
 It will delete the software directory and all the files within.
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### tar
@@ -216,6 +238,8 @@ $ sudo tar -zxvf ~/Downloads/software.tar.gz -C /opt/
 
 It will unzip the file named "software.tar.gz" and paste the content within /opt/ folder.
 
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+
 ***
 
 ### apt
@@ -231,5 +255,7 @@ $ sudo apt install libssl-dev
 ```
 
 It will install "libssl-dev" library.
+
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
 
 ***
