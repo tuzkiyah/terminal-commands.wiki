@@ -8,7 +8,7 @@ important terminal commands:
 
 `wget`
 
-example: 
+`example: `
 
 `wget http://download.api.software.com/track/beta/endpoint/os/linux-x64-ubuntu-13-04 -O software.tar.gz`
 
