@@ -5,10 +5,10 @@ important terminal commands:
 
 ### Command list
 
-* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#wget)
-* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#sudo)
-* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ln)
-* [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#touch)
+* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Home#wget)
+* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Home#sudo)
+* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Home#ln)
+* [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Home#touch)
 * [ls](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ls)
 * [cd](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#cd)
 * [grep](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#grep)
@@ -37,7 +37,7 @@ $ wget http://download.api.software.com/download-link -O software.tar.gz
 
 The purpose of -O flag is to copy the download file into software.tar.gz new file that will be created by this command. so this command create a new file with the name software.tar.gz and copy the content of downloaded file into it. if you don't use -O flag than the file name stay the same as the original downloaded file name.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home#command-list)
 
 ***
 
@@ -57,7 +57,7 @@ $ sudo wget http://download.api.software.com/link -O software.tar.gz
 
 This will make sure to download a file even if the user has no rights (for local machine) to download it, for this the terminal may ask for super user password, if its not been given already.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home#command-list)
 
 ***
 
@@ -77,7 +77,7 @@ sudo ln -s /opt/software-exe-ver1/server /usr/bin/software-exe
 
 Create a link to the executable file.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home#command-list)
 
 ***
 
