@@ -55,7 +55,7 @@ $ sudo wget http://download.api.software.com/link -O software.tar.gz
 
 This will make sure to download a file even if the user has no rights (for local machine) to download it, for this the terminal may ask for super user password, if its not been given already.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
+[Back to top](#command-list)
 
 ***
 
@@ -75,7 +75,7 @@ sudo ln -s /opt/software-exe-ver1/server /usr/bin/software-exe
 
 Create a link to the executable file.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
+[Back to top](#command-list)
 
 ***
 
@@ -95,7 +95,7 @@ touch filename.txt
 
 Empty file will be created with the name filename.txt
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
+[Back to top](#command-list)
 
 ***
 
