@@ -3,8 +3,8 @@ Important terminal commands are as follows:
 
 ### Command list
 
-* [wget](https://github.com/tuzkiyah/terminal-commands/wiki#wget)
-* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki#sudo)
+* [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#wget)
+* [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#sudo)
 * [ln](https://github.com/tuzkiyah/terminal-commands/wiki#ln)
 * [touch](https://github.com/tuzkiyah/terminal-commands/wiki#touch)
 * [ls](https://github.com/tuzkiyah/terminal-commands/wiki#ls)
