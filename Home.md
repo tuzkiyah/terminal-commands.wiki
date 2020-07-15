@@ -8,15 +8,15 @@ important terminal commands:
 * [wget](https://github.com/tuzkiyah/terminal-commands/wiki#wget)
 * [sudo](https://github.com/tuzkiyah/terminal-commands/wiki#sudo)
 * [ln](https://github.com/tuzkiyah/terminal-commands/wiki#ln)
-* [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Home#touch)
-* [ls](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#ls)
-* [cd](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#cd)
-* [grep](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#grep)
-* [tab](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#tab)
-* [mkdir](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#mkdir)
-* [rm](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#rm)
-* [tar](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#tar)
-* [apt](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#apt)
+* [touch](https://github.com/tuzkiyah/terminal-commands/wiki#touch)
+* [ls](https://github.com/tuzkiyah/terminal-commands/wiki#ls)
+* [cd](https://github.com/tuzkiyah/terminal-commands/wiki#cd)
+* [grep](https://github.com/tuzkiyah/terminal-commands/wiki#grep)
+* [tab](https://github.com/tuzkiyah/terminal-commands/wiki#tab)
+* [mkdir](https://github.com/tuzkiyah/terminal-commands/wiki#mkdir)
+* [rm](https://github.com/tuzkiyah/terminal-commands/wiki#rm)
+* [tar](https://github.com/tuzkiyah/terminal-commands/wiki#tar)
+* [apt](https://github.com/tuzkiyah/terminal-commands/wiki#apt)
 
 
 ***
@@ -77,7 +77,7 @@ sudo ln -s /opt/software-exe-ver1/server /usr/bin/software-exe
 
 Create a link to the executable file.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -97,7 +97,7 @@ touch filename.txt
 
 Empty file will be created with the name filename.txt
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -117,7 +117,7 @@ ls
 
 List will be shown of the current directory of the terminal.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -142,7 +142,7 @@ It will take you inside folder name folder-name
 
 ```
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -162,7 +162,7 @@ ls | grep name
 
 It will only show the files or folder list with the name "name" in their name.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -184,7 +184,7 @@ Thus entering "1" or "2" and than again pressing the "tab" will complete the res
 
 ```
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -202,7 +202,7 @@ $ mkdir new-dir
 
 It will make a new directory with the name "new-dir"
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -220,7 +220,7 @@ $ sudo rm -rf /usr/bin/software
 
 It will delete the software directory and all the files within.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -238,7 +238,7 @@ $ sudo tar -zxvf ~/Downloads/software.tar.gz -C /opt/
 
 It will unzip the file named "software.tar.gz" and paste the content within /opt/ folder.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
 
@@ -256,6 +256,6 @@ $ sudo apt install libssl-dev
 
 It will install "libssl-dev" library.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Home/_edit#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
 
 ***
