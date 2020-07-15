@@ -5,16 +5,16 @@ Important terminal commands are as follows:
 
 * [wget](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#wget)
 * [sudo](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#sudo)
-* [ln](https://github.com/tuzkiyah/terminal-commands/wiki#ln)
-* [touch](https://github.com/tuzkiyah/terminal-commands/wiki#touch)
-* [ls](https://github.com/tuzkiyah/terminal-commands/wiki#ls)
-* [cd](https://github.com/tuzkiyah/terminal-commands/wiki#cd)
-* [grep](https://github.com/tuzkiyah/terminal-commands/wiki#grep)
-* [tab](https://github.com/tuzkiyah/terminal-commands/wiki#tab)
-* [mkdir](https://github.com/tuzkiyah/terminal-commands/wiki#mkdir)
-* [rm](https://github.com/tuzkiyah/terminal-commands/wiki#rm)
-* [tar](https://github.com/tuzkiyah/terminal-commands/wiki#tar)
-* [apt](https://github.com/tuzkiyah/terminal-commands/wiki#apt)
+* [ln](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#ln)
+* [touch](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#touch)
+* [ls](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#ls)
+* [cd](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#cd)
+* [grep](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#grep)
+* [tab](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#tab)
+* [mkdir](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#mkdir)
+* [rm](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#rm)
+* [tar](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#tar)
+* [apt](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#apt)
 
 
 ***
@@ -35,7 +35,7 @@ $ wget http://download.api.software.com/download-link -O software.tar.gz
 
 The purpose of -O flag is to copy the download file into software.tar.gz new file that will be created by this command. so this command create a new file with the name software.tar.gz and copy the content of downloaded file into it. if you don't use -O flag than the file name stay the same as the original downloaded file name.
 
-[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki#command-list)
+[Back to top](https://github.com/tuzkiyah/terminal-commands/wiki/Important-Ubuntu-Terminal-Commands#command-list)
 
 ***
 
