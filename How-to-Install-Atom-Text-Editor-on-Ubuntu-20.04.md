@@ -1,4 +1,4 @@
-Download and Install Atom on Ubuntu 20.04 Lts
+### Download and Install Atom on Ubuntu 20.04 Lts
 
 Step 1. The installation of Atom Text Editor on Ubuntu 20.04 is a rather simple process. From your terminal window execute the following snap command to begin the installation: 
 
