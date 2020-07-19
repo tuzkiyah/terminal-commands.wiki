@@ -1,6 +1,6 @@
 this page will contain all the links to all problems and their solutions we've faced while setting up working on ubuntu.
 
-following lynix installations are for Ubuntu 64x bit 20.04 LTS
+following lynix installations are for **Ubuntu 64x bit 20.04 LTS**
 
 [how to install atom text editor](https://github.com/tuzkiyah/terminal-commands/wiki/How-to-Install-Atom-Text-Editor-on-Ubuntu-20.04)
 
