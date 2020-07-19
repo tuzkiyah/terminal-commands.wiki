@@ -1,6 +1,6 @@
 Welcome to the pre-programming toturials. in this part of the training series we will examine: 
 
-1. lynix terminal commands and their several desired features
+1. linux terminal commands and their several desired features
 
 2. learn ubuntu operating system features
 
