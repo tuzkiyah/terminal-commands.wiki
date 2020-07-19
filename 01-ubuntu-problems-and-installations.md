@@ -1,0 +1,1 @@
+this page will contain all the links to all problems and their solutions we've faced while setting up working on ubuntu.
