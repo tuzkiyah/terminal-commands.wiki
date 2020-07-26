@@ -6,7 +6,6 @@ Step 1. Update the packages index and install the dependencies by running the fo
 ```
 
 $ sudo apt update
-
 $ sudo apt install software-properties-common apt-transport-https wget
 
 ```
